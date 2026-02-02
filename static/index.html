@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="bg-particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">🤖</div>
+            <h1>AI Voice Assistant</h1>
+        </div>
+        <div class="header-actions">
+            <button class="icon-btn" id="clearBtn" title="Clear chat">🗑️</button>
+        </div>
+    </header>
+
+    <!-- Chat Container -->
+    <div class="chat-container" id="chatContainer">
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome message -->
+            <div class="welcome-message" id="welcomeMessage">
+                <div class="welcome-icon">👋</div>
+                <h2>Hello! How can I help you?</h2>
+                <p>Click the microphone to speak, or type your message below.</p>
+                <div class="suggestions">
+                    <button class="suggestion-chip" data-text="What can you do?">What can you do?</button>
+                    <button class="suggestion-chip" data-text="Tell me a joke">Tell me a joke</button>
+                    <button class="suggestion-chip" data-text="What's the latest news?">What's the news?</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+        <div class="status-bar" id="statusBar">
+            <div class="status-dot"></div>
+            <span id="statusText">Ready to listen</span>
+        </div>
+        <div class="input-container">
+            <div class="text-input-wrapper">
+                <textarea 
+                    class="text-input" 
+                    id="textInput" 
+                    placeholder="Type a message..."
+                    rows="1"
+                ></textarea>
+                <button class="send-btn" id="sendBtn" disabled title="Send message">
+                    <span>➤</span>
+                </button>
+            </div>
+            <button class="mic-btn" id="micBtn" title="Click to record">
+                <span class="mic-icon" id="micIcon">🎤</span>
+                <div class="waveform" id="waveform">
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                </div>
+                <span class="recording-timer" id="recordingTimer">0:00</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hidden audio player -->
+    <audio id="audioPlayer"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
