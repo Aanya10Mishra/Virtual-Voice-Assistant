@@ -1,4 +1,4 @@
-# 🤖 AI Voice Assistant
+## 🤖 AI Voice Assistant
 
 A modern, interactive voice assistant web application that uses speech-to-text, AI-powered responses, and text-to-speech to create a natural conversational experience.
 
@@ -254,4 +254,10 @@ MIT License - feel free to use this project for personal or commercial purposes.
 - [Tavily](https://tavily.com) - AI-powered search
 - [Flask](https://flask.palletsprojects.com) - Python web framework
 
----
+
+##  UI of the Application
+
+<img width="1887" height="907" alt="Screenshot 2026-02-02 123310" src="https://github.com/user-attachments/assets/c9dc891a-24b2-4e69-84db-a6d399bc6fa5" />
+
+
+<img width="1907" height="898" alt="Screenshot 2026-02-02 123646" src="https://github.com/user-attachments/assets/23f617df-7691-4a1b-b2d1-2746e2082c5a" />
